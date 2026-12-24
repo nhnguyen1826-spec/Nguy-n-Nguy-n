@@ -1,0 +1,23 @@
+@startuml itclmdemo
+skinparam ClassAttributeIconSize 0
+class Point{
+    -Tungdo : int
+    -Hoanhdo : int
+    +Point()
+    +Point (Tungdo : 0, Hoanhdo : 0)
+    +Point (Tungdo : int, Hoanhdo : int)
+    +tinhchuvi ():int
+    +tinhdientich ():int
+    +khoigan():int
+    +dichuyen():int
+    +hienthi():int
+}
+class Hinh{
+    +Hinh()
+
+
+}
+Hinh <|-- Point : quan he ke thua
+
+
+@enduml
